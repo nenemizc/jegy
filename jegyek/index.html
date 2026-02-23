@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>turak</title>
+  </head>
+  <body>
+    <form>
+      <label for="nev">Név</label>
+      <input type="text" name="" id="nev" required>
+      <label for="program">Program</label>
+      <select name="" id="program"></select>
+      <label for="szam">Darabszám</label>
+      <input type="number" id="szam" required min="1" max="2">
+      <button id="ok">Kosárba</button>
+    </form>
+    <table>
+      <thead>
+        <th>Név</th>
+        <th>Program</th>
+        <th>Darabszám</th>
+        <th>Ár</th>
+      </thead>
+      <tbody id="tbody"></tbody>
+      <tfoot>
+        <tr>
+          <td>Összesen:</td>
+          <td></td>
+          <td></td>
+          <td id="osszes"></td>
+        </tr>
+      </tfoot>
+    </table>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
